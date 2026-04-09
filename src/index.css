@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite-react/dist/esm/**/*.mjs";
+
+:root {
+  font-family: "Satoshi", "Segoe UI", sans-serif;
+  color: #0f172a;
+  background: #f4f7fb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.shopping-card {
+  box-shadow: 0 20px 60px -45px rgba(15, 23, 42, 0.22);
+}
+
+.shopping-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 28px 75px -45px rgba(15, 23, 42, 0.24);
+}
+
+.shopping-input input {
+  min-height: 46px;
+  border-radius: 0.9rem;
+  border-color: rgba(148, 163, 184, 0.28);
+  background: #fff;
+}
+
+.shopping-input input:focus {
+  border-color: rgb(16, 185, 129);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.12);
+}
+
+::selection {
+  background: rgba(16, 185, 129, 0.18);
+}

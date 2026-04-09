@@ -1,0 +1,26 @@
+Redux nima?
+Redux bu ilova ichidagi umumiy state saqlanadigan markaziy joy. Hamma komponentlar kerakli ma'lumotni shu yerdan oladi.
+
+Nega ishlatiladi?
+Komponentlar ko'payganda state tarqoq bo'lib ketadi. Redux ma'lumot oqimini tartibli, tushunarli va boshqariladigan qiladi.
+
+Qaysi muammoni hal qiladi?
+Prop drilling, takroriy state va chalkash yangilanishlar muammosini kamaytiradi.
+
+store
+Butun ilovaning state ombori.
+
+slice
+State ning bitta bo'lagi va unga tegishli action hamda reducerlar.
+
+reducer
+State qanday o'zgarishini yozadigan funksiya.
+
+action
+Nima sodir bo'lganini bildiradigan obyekt.
+
+dispatch
+Action ni store ga yuborish usuli.
+
+useSelector
+Storedan kerakli state ni olish hooki.
